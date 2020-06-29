@@ -1,11 +1,11 @@
-### Screen readers
+### Screen Readers
  The application has been tested with the following screen readers:
   * Chromevox - This is the recommended reader at this time. It has fewer keyboard shortcuts that interfere with the apps keyboard shortcuts.
   * Windows Narrator - This is a great reader that has lots of keyboard shortcuts itself making it challenging to use in combination with the app's keyboard shortcuts at this time.
 
  Screen readers can read in different language if the proper language pack is installed. Please install an alternate reader language pack and then select a voice from that pack to enable reading in the new language. All language packs supporting reading in English by default.
 
-### Keyboard shortcuts
+### Keyboard Shortcuts
  Generic Chrome shortcuts that are helpful:
   * Enable/Disable Chromevox: **Alt-Shift-A twice quickly**
   * Switch Context Zones: **F6**
