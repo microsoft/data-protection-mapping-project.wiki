@@ -1,5 +1,3 @@
-## Architecture
-
 ### Data Origin
  *   The data originates from the [Xlsx file](src/assets/database.xlsx).
  *   The build pipeline runs the [converter.js](package.json#L15) script to convert the Xlsx to a json file that is optimized for the app to consume.
