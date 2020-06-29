@@ -1,4 +1,4 @@
-### UI Overview:
+### Overview:
 
  The UI is a modern [Angular](https://angular.io/) application. It's tracks the latest version of Angular which is constantly evolving.
 
