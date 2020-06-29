@@ -21,6 +21,7 @@
   * Collapse tree, Move to ancestor: **Shift-Left**
   * Change tabs: **Shift-1, Shift-2, Shift-3**
   * Toggle focus between tab and graph columns: **Shift-1, Shift-2, Shift-3**
+  * Move to tree root: **Home**
 
 
 Copyright (c) Data Protection Mapping Project. All rights reserved.
