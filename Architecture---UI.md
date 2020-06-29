@@ -1,13 +1,12 @@
 ## Architecture
 
-### UI
-#### Overview:
+### UI Overview:
 
- The UI is a modern [Angular](https://angular.io/) application. It's intended to be kept up to date with the latest version which is constantly evolving.
+ The UI is a modern [Angular](https://angular.io/) application. It's tracks the latest version of Angular which is constantly evolving.
 
- Localling you can run a dev server that will automatically detect changes and refresh your browser. There is a production build to run to package the deployable app.
+ Locally you can run a dev server that will automatically detect changes and refresh your browser. There is a production build to run to package the deployable app.
 
-#### Noteable Files:
+#### Notable Files:
 
 * GraphComponent:
 
@@ -49,5 +48,7 @@
 
 ### Search
  * Todo, how does the search work?
+
+
 Copyright (c) Data Protection Mapping Project. All rights reserved.
 Licensed under the MIT License.
