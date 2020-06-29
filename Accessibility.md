@@ -19,9 +19,9 @@
   * Move up/down in tree: **Shift-Up, Shift-Down**
   * Expand tree, Move to descendant: **Shift-Right**
   * Collapse tree, Move to ancestor: **Shift-Left**
+  * Move to tree root: **Home**
   * Change tabs: **Shift-1, Shift-2, Shift-3**
   * Toggle focus between tab and graph columns: **Shift-1, Shift-2, Shift-3**
-  * Move to tree root: **Home**
 
 
 Copyright (c) Data Protection Mapping Project. All rights reserved.
