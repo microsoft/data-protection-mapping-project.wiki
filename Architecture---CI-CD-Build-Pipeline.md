@@ -1,5 +1,3 @@
-## Architecture
-
 ### Build pipeline
   Git: https://github.com/microsoft/data-protection-mapping-project
 
