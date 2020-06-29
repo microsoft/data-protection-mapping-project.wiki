@@ -1,10 +1,10 @@
 ### Data Origin
- *   The data originates from the [Xlsx file](src/assets/database.xlsx).
+ *   The data originates from the [Xlsx file](https://github.com/microsoft/data-protection-mapping-project/blob/master/src/assets/database.xlsx).
  *   The build pipeline runs the [converter.js](package.json#L15) script to convert the Xlsx to a json file that is optimized for the app to consume.
  *   The data is static in the app. There are no external APIs or data sources connected to this app. 
 
 ### Data Structure
- This section describes the schema of the [Xlsx file](src/assets/database.xlsx).
+ This section describes the schema of the [Xlsx file](https://github.com/microsoft/data-protection-mapping-project/blob/master/src/assets/database.xlsx).
 
 #### Sheets
  The sheets are in a specific order in the Xlsx.
