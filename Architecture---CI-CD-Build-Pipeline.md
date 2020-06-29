@@ -1,6 +1,3 @@
-Copyright (c) Data Protection Mapping Project. All rights reserved.
-Licensed under the MIT License.
-
 ## Architecture
 
 ### Build pipeline
@@ -18,3 +15,6 @@ Licensed under the MIT License.
   1. Converts Xlsx file to a json file for app consumption.
   1. Builds the production Angular web app.
   1. Publishes the built files to an Azure WebApp.
+
+Copyright (c) Data Protection Mapping Project. All rights reserved.
+Licensed under the MIT License.
