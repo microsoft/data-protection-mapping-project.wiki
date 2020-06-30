@@ -28,7 +28,7 @@
 
  2) The second table is for notes. It is preceded by a line that says "Notes". It has a row for each note at the level of a link between the individual regulation and ISO standard.
   Fields:
-    * id - Section id in for the individual regulation, ex: 6.5.4.3.a.
+    * id - Section id in for the individual regulation section, ex: 6.5.4.3.a.
     * isoid - With regard to this list of ISO standard, ex: 7.3.1;7.4.6;7.4.7;7.4.8. Semicolon delimited ISO standard ids.
     * comment - Display this comment.
 
